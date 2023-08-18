@@ -27,6 +27,7 @@
 
 [추가 이력]
 - 멀티캠퍼스 AI Backend engineering과정 참여(2023.06.26~)
+- 오픈소스 컨트리뷰션 아카데미(OSSCA) Azure SDK for python 팀 참여(2023.07.12~)
 - 현대엔지비 H-mobility 교육과정 수료
 - 매치업 자율주행 인증서 취득
 
