@@ -23,17 +23,12 @@
 
 ## Requirements
 - 주요 딥러닝 프레임워크에 대해서 익숙하신 분 (PyTorch, TensorFlow, HuggingFace 등)
-
 - Generative AI와 관련된 딥러닝 모델에 대한 이해와 구현이 가능한 분 (Diffusion 등)
-
 - 새로운 분야를 개척하며 내가 보유한 지식을 활용하여 창의적인 아이디어를 구현하고 새로운 것을 만드는 과정을 즐기는 분.
 
 ## Good-to-have
 
 - 딥러닝을 활용한 서비스 개발 경험이 있으신 분
-
 - 모델의 Inference system 최적화 경험이 있으신 분
-
 - 3D 아바타 모션(blendshape, rigging 등)과 관련된 연구 경험이 있으신 분
-
 - 음성 도메인 딥러닝(STT, TTS, Lip-sync, 감정분석 등) 연구 경험이 있으신 분
