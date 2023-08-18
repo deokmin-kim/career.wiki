@@ -5,4 +5,4 @@
 
 #AI/ML 채용 회사 분석
 
-[하위페이지](./JD analysis.md)
+[하위페이지](./JD-Analysis)
