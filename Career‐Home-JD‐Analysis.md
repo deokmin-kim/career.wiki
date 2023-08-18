@@ -80,3 +80,57 @@
 - Kubernetes 사용 경험, 서버 운영 경험이 있으신 분
 - 생성형 AI, 3D 환경에 대한 이해가 있으신 분
 - TensorFlow, PyTorch, MXNet 등 각종 머신러닝 프레임워크에 대한 이해가 있으신 분
+
+
+---------------
+# [디메타 - AI Engineer / AI Scientist (Junior)](https://www.wanted.co.kr/wd/139525)
+
+## JD
+- 열차 운송 시스템 관련 Data Analysis 를 통한 예측 솔루션 개발
+- Deep Learning 및 Computer Vision 기반의 열차 영상 분석 시스템 솔루션 개발
+- Reinforcement Learning을 이용한 열차 운행 최적화 알고리즘 및 시스템 개발
+
+## Requirements
+- Python, C++ 를 사용하여 알고리즘 또는 시스템 개발 경험이 있으신 분
+- Artificial Intelligence / Computer Science / Data Science / Statistics / Electric Engineering 등 이 · 공 계열 학사 이상 학위 보유하신 분
+- PyTorch, TensorFlow 와 같은 머신러닝 프레임워크 사용 경험이 있으신 분
+- 협업 및 의사소통이 원활하신 분
+
+
+
+## Good-to-have
+- Artificial Intelligence / Computer Science / Data Science / Statistics / Electric Engineering 등 이 · 공 계열 석사 이상 학위 보유하신 분 
+- Deep learning, Reinforcement Learning, Computer Vision based Image Processing 기반의 알고리즘 또는 시스템 개발 프로젝트 경력이 있으신 분 
+- AI, Deep Learning, Machine Learning 관련 분야 학회 논문 1편 이상 보유하신 분 
+- 최신 논문에 대한 빠른 이해 및 구현 능력이 있으신 분
+- 교통/물류 관련 예측 및 최적화 프로젝트 경험 혹은 영상 관련 프로젝트 경험이 있으신 분
+
+
+-------------------------
+# [피플펀드컴퍼니 - 머신러닝(ML) 소프트웨어 엔지니어](https://www.wanted.co.kr/wd/155823)
+
+## JD
+- 고객에게 혁신적인 금융 상품을 제공할 수 있는 적합한 모델을 실험하고 고도화 합니다.
+- 금융 데이터를 활용한 설계 및 가공을 주도합니다
+
+## Requirements
+- ML 및 관련 전공 학/석사 이상인 분 또는 그에 준하는 실무 경험이 있는 분
+- 금융 분야 및 ML 논문을 이해하고 구현할 수 있는 개발 능력과 어학 능력을 보유한 분
+- 창의적인 문제 해결 능력을 보유한 분
+
+## Good-to-have
+- 빅데이터 파이프라인 (마이닝, 클리닝, 웨어하우싱) 구성에 능숙하신 분
+- 풍부한 프로그래밍 경험이 있으신 분
+- 하고 싶은 일이 있으면, 도전도 좌절도 마다하지 않는 분
+
+
+------------------------------------------------------
+# 
+
+## JD
+
+
+## Requirements
+
+
+## Good-to-have
