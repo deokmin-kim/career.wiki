@@ -8,7 +8,7 @@
 ------------
 # [플루언트- AI 연구원( 연구원, MLOps, 엔지니어)](https://www.wanted.co.kr/wd/128700)
 
-<details>공고 내용<summary></summary>
+<details><summary>공고 내용</summary>
 ## JD
 
  음성&캠 기반 실시간 고퀄리티 아바타 모션캡쳐 스타트업 플루언트입니다. 음성 AI기반 아바타 안면 표정 구현 솔루션, 웹캠 기반 풀모션 트래킹 기술이 있습니다. 스파크랩과 한국투자액셀러레이터에서 시드투자를 받았으며, 글로벌 진출을 위한 준비를 하고 있습니다. 팁스 선정 및 다양한 국내외 콘테스트에서 우승을 차지했습니다. 관계적인 스트레스가 없고 근무하기 편한 환경을 제공합니다.
@@ -37,7 +37,7 @@
 
 ------------------------------
 # [루센트블록 - [Tech]Data engineer](https://www.wanted.co.kr/wd/132445)
-<details>공고 내용<summary></summary>
+<details><summary>공고 내용</summary>
 
 ## JD
 - 정형/반정형/비정형 데이터 수집 파이프라인 설계, 구축 및 운영 관리
@@ -62,7 +62,7 @@
 
 ----------------------
 # [리콘랩스 - MLOps 엔지니어](https://www.wanted.co.kr/wd/175931)
-<details>공고 내용<summary></summary>
+<details><summary>공고 내용</summary>
 
 ## JD
 - 3D 콘텐츠 생성을 위한 ML 모델이 엔드 유저에게 전달 될 수 있도록 개발자와 AI 연구원 간의 긴밀한 협업
@@ -87,7 +87,7 @@
 
 ---------------
 # [디메타 - AI Engineer / AI Scientist (Junior)](https://www.wanted.co.kr/wd/139525)
-<details>공고 내용<summary></summary>
+<details><summary>공고 내용</summary>
 
 ## JD
 - 열차 운송 시스템 관련 Data Analysis 를 통한 예측 솔루션 개발
@@ -112,7 +112,7 @@
 
 -------------------------
 # [피플펀드컴퍼니 - 머신러닝(ML) 소프트웨어 엔지니어](https://www.wanted.co.kr/wd/155823)
-<details>공고 내용<summary></summary>
+<details><summary>공고 내용</summary>
 
 ## JD
 - 고객에게 혁신적인 금융 상품을 제공할 수 있는 적합한 모델을 실험하고 고도화 합니다.
@@ -131,7 +131,7 @@
 
 ------------------------------------------------------
 # [컨트롤에프 - 인공지능연구원](https://www.wanted.co.kr/wd/110338)
-<details>공고 내용<summary></summary>
+<details><summary>공고 내용</summary>
 
 ## JD
 빅데이터, 인공지능 등의 신기술을 활용하여 고객 맞춤형 기상융합 정보를 제공하는 컨트롤에프에서 함께 성장할 인재들을 모십니다.
@@ -153,7 +153,7 @@
 
 -----------------------
 # [브레인벤처스 - AI딥러닝 비전 개발자](https://www.wanted.co.kr/wd/163777)
-<details>공고 내용<summary></summary>
+<details><summary>공고 내용</summary>
 
 ## JD
 - 초소형 모빌리티 주행간 카메라 센서로 객체 인식 개발 및 최적화 (Object detection, Object tracking
@@ -179,7 +179,7 @@
 
 ---------------------------
 # []()
-<details>공고 내용<summary></summary>
+<details><summary>공고 내용</summary>
 
 ## JD
 
