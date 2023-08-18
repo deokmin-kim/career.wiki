@@ -29,6 +29,7 @@
 - 멀티캠퍼스 AI Backend engineering과정 참여(2023.06.26~)
 - 현대엔지비 H-mobility 교육과정 수료
 - 매치업 자율주행 인증서 취득
+
 [기술 스택 및 언어]
 - Python (고급)
 - scikit-learn (중급)
