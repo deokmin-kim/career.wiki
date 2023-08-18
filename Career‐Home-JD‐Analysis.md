@@ -4,9 +4,7 @@
 * 회사/팀 소개(Job Description)
 * 자격요건(Requirement)
 * 우대사항(Good-to-have)
-------------
-# 목차
-1. [플루언트](플루언트- AI 연구원( 연구원, MLOps, 엔지니어))
+
 ------------
 # [플루언트- AI 연구원( 연구원, MLOps, 엔지니어)](https://www.wanted.co.kr/wd/128700)
 
